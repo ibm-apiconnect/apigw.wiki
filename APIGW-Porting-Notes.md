@@ -12,6 +12,8 @@ This Gateway is compatible with APIC v5, and therefore after the migration from 
 
 This is a new Gateway available in APIC 2018.  It provides many improvements in interface, performance, debugability, etc.  It is not fully backwards compatible.  After migrating from APIC v5 to APIC v2018, you have the option of staying with the `v5c` Gateway or of porting your API to the `apigw`.  If you choose to port your API to take advantage of the API Gateway features, this document has some helpful notes for things to think about during your porting process.
 
+![Path - v5 to APIGW](https://user-images.githubusercontent.com/6707904/52086000-d0705400-2573-11e9-9c36-ceb9679bb47b.png)
+
 ## APIGW - High-Level Design
 
 APIGW was redesigned and reimplemented "from scratch" to have improved interfaces for easier API Development, debug, performance, etc.  In most ways it is compatible with v5c, but these improvements necessitate porting.
