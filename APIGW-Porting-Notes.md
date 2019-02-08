@@ -38,7 +38,7 @@ Here are some high-level examples (see below for lower-level details):
 
 - **Gateway Type**
 
-To target the new APIGW, you have to set the gateway to `datapower-api-gateway`.
+   - To target the new APIGW, you have to set the gateway to `datapower-api-gateway`.
 Doing *only* that change would break because the policies used in the assembly need to all change, see below for more information about the other changes.  However, this is a required step so that you are targeting the new Gateway.
 
 - **Custom Policies**
