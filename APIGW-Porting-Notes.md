@@ -164,6 +164,7 @@ The items below indicate adjustments in OAuth functionality between the DataPowe
 - **Gateway Script (GWS)**
    - Require statements are expensive.   Required packages that are not actually being referenced should be removed.
    - Entry costs are high for GWS.   Sequential GwS within an assembly should be merged into a single GwS action.
+   - When coding for APIGW, access transaction variables via the context object rather than from the v5c `apim` object.   Avoid `require apim` in GWS.
 
 - **Map**
    - Variable resolution within map is expensive .  In the map’s properties, disable “Resolve API Connect variable references”
@@ -171,4 +172,6 @@ The items below indicate adjustments in OAuth functionality between the DataPowe
 
 - **Switch**
    - Avoid extra casts, switch cases are always boolean regardless , so you can avoid type casting as in: `($boolean(statusCode = '200'))`
-   - When coding for APIGW, access transaction variables via the context object rather than from the v5c `apim` object.   Avoid `require apim` in GWS.
+
+- **Parse**
+   - Remove unneeded `parse` policies.  `Parse` should be used either because another policies requires parsed data as input (such as `validate`, `xslt`, `json2xml`, etc.), or because you want to enforce Threat Protection settings or calculate Parse Metrics.
