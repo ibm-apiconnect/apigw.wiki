@@ -175,3 +175,8 @@ The items below indicate adjustments in OAuth functionality between the DataPowe
 
 - **Parse**
    - Remove unneeded `parse` policies.  `Parse` should be used either because another policies requires parsed data as input (such as `validate`, `xslt`, `json2xml`, etc.), or because you want to enforce Threat Protection settings or calculate Parse Metrics.
+
+# Links
+
+Knowledge Center article about porting to APIGW:
+https://www.ibm.com/support/knowledgecenter/en/SSMNED_2018/com.ibm.apic.toolkit.doc/task_apim_api_convert_gateway.html
