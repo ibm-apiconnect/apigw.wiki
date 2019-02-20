@@ -35,3 +35,7 @@ In APIC v5, the Management node knows about every Gateway in the Gateway cluster
 In APIC v2018 (for both Gateway types), the Management node knows only about the Gateway Cluster as a whole, and the cluster is in control of members of the cluster itself.  This means that the administrator in charge of the Gateways can take individual Gateways in or out of rotation, scale-up/scale-down, etc., without needing to touch the Management node.
 
 <img width="371" alt="image" src="https://user-images.githubusercontent.com/6707904/53108925-e08daa80-3505-11e9-96f6-3377cd2acdc9.png">
+
+# Links
+
+For a comparison of the v5c GW and the APIGW, see https://www.ibm.com/support/knowledgecenter/en/SSMNED_2018/com.ibm.apic.overview.doc/rapic_gateway_types.html
